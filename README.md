@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://rangefy.vercel.app"><b>Live App</b></a> ·
-  <a href="https://youtu.be/REPLACE_WITH_DEMO"><b>Demo Video</b></a> ·
+  <a href="https://youtu.be/AzENIhQFIm8"><b>Demo Video</b></a> ·
   <a href="https://docs.google.com/presentation/d/1nNHAJz3MeQKNjKMPDXCHON2-eMMdxYxh/edit?usp=sharing"><b>Pitch Deck</b></a> ·
   <a href="docs/Rangefy.md"><b>Design Doc</b></a>
 </p>
@@ -137,3 +137,4 @@ Everything runs on Vercel: the app, a keeper route (`/api/keeper`: rebalance, ha
 ## Limitations
 
 Testnet only and unaudited · one position per vault · keeper is centralised in the demo (anyone can still rebalance) · model trained on CEX prices, not testnet flow.
+
